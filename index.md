@@ -1,6 +1,6 @@
 # Privacy Policy: Downwards: The Descent
 
-Last updated: December 3, 2026
+Last updated: December 10, 2026
 
 Downwards: The Descent (the "app") is a mobile game published by Rolling Byte Studio ("we", "us").
 
@@ -18,14 +18,19 @@ The leaderboard is optional and off until you join it. If you join, the app sign
 
 We do not collect your real name, e-mail address, location, contacts or photos. You can leave the leaderboard at any time from the leaderboard screen: your entry is then deleted. Data is processed by Google Firebase (Firestore and Authentication) under Google's privacy policy (https://policies.google.com/privacy).
 
+## Rewarded video ads (optional)
+The app can offer optional rewarded video ads (for example to double the Shards earned after a run). Ads are only shown if you tap the button to watch one. They are provided by Vungle / Liftoff (https://liftoff.io/privacy-policy/). Before your first ad, the app asks for your consent. If you allow it, the ad provider may collect and process your device's advertising ID, IP address and device and ad-interaction information to deliver and measure ads. If you decline, no ad is shown and the advertising SDK is not started. You can change your choice at any time with "AD CHOICES" in the main menu. The game is fully playable without ads.
+
+Before the first ad, the app also asks whether you are 13 or older. This answer is stored only on your device. If you answer that you are under 13, no ads are shown.
+
 ## Information we collect
-Only what the leaderboard section above describes, and only if you join. The app has no analytics and no advertising.
+Only what the leaderboard section above describes (if you join), and what the ad provider collects if you consent to rewarded ads. We have no analytics. Your daily challenge, login streak and settings stay on your device. If you use the share button, the image is created on your device and sent only to the app you choose.
 
 ## Children
-The app is not directed to children under 13. It does not ask for any personal information from anyone.
+The app is not directed to children under 13. Ads are not shown to users who say they are under 13.
 
 ## Changes
-If a future version changes how information is handled (for example by adding ads or purchases), we will update this policy and the Google Play listing before releasing that version.
+If a future version changes how information is handled (for example by adding purchases), we will update this policy and the Google Play listing before releasing that version.
 
 ## Contact
 Rolling Byte Studio: timothe.rolland@gmail.com
